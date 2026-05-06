@@ -12,18 +12,18 @@ advent-of-code/
 │   └── day01/
 │       ├── part1.js
 │       ├── part2.js
-│       └── input.txt
+│       └── input.js
 └── 2024/
     └── day01/
         ├── part1.js
         ├── part2.js
-        └── input.txt
+        └── input.js
 ```
 
 - `YYYY/` → Year directory
 - `dayXX/` → Day directory
 - `part1.js`, `part2.js` → Solutions
-- `input.txt` → Puzzle input (ignored)
+- `input.js` → Puzzle input as an ES module exporting the input value (ignored)
 
 ## Usage
 
@@ -38,10 +38,16 @@ node 2024/day01/part2.js
 
 Puzzle inputs are not committed, following Advent of Code guidelines.
 
+Each input file is an ES module named `input.js` that exports the puzzle data. For example:
+
+```js
+export const input = `your input text here`;
+```
+
 To run a solution:
 
 1. Download your personal input
-2. Place it in the corresponding `dayXX/` directory as `input.txt`
+2. Place it in the corresponding `dayXX/` directory as `input.js`
 
 ## Status
 
